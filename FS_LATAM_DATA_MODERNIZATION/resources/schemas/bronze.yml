@@ -1,4 +1,0 @@
-schema:
-  name: financialservices_latam
-  catalog: ${bundle.variables.catalog}
-  comment: "Camada Bronze - dados brutos"

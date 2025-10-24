@@ -13,7 +13,6 @@ targets:
     default: true
     workspace:
       host: https://adb-2671101163904232.12.azuredatabricks.net
-
   # The 'prod' target, used for production deployment.
   # prod:
   #   mode: production
