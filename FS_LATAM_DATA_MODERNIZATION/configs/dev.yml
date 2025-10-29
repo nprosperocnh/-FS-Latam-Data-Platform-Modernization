@@ -1,4 +1,0 @@
-variables:
-  catalog: financialservices_latam
-  schema_prefix: financialservices_latam
-  environment: dev
