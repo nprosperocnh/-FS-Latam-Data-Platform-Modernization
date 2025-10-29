@@ -1,0 +1,15 @@
+# The main pipeline for DATA_MODERNIZATION
+resources:
+  pipelines:
+    DATA_MODERNIZATION_pipeline:
+      name: DATA_MODERNIZATION_pipeline
+      ## Catalog is required for serverless compute
+      catalog: financialservices_latam
+      schema: dbo #DATA_MODERNIZATION_${bundle.target}
+      serverless: true
+      libraries:
+        - notebook:
+            path: ../src/pipeline.ipynb
+
+      configuration:
+        bundle.sourcePath: ${workspace.file_path}/src
