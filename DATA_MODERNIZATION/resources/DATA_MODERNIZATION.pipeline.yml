@@ -4,12 +4,11 @@ resources:
     DATA_MODERNIZATION_pipeline:
       name: DATA_MODERNIZATION_pipeline
       ## Catalog is required for serverless compute
-      catalog: financialservices_latam
-      schema: dbo #DATA_MODERNIZATION_${bundle.target}
+      catalog: silver_fins_${bundle.target}
+      schema: qg_orion
       serverless: true
       libraries:
         - notebook:
-            path: ../src/pipeline.ipynb
-
+            path: ../src/orn_cg_bolet.ipynb
       configuration:
         bundle.sourcePath: ${workspace.file_path}/src
