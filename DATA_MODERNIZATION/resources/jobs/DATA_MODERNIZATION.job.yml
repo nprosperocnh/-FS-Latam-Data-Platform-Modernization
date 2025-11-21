@@ -17,21 +17,9 @@ resources:
       tasks:
         - task_key: notebook_task
           notebook_task:
-            notebook_path: ../src/notebook.ipynb
+            notebook_path: ../src/fs_data_mordernization/transformations/gold/work/orn_cg_bolet.ipynb
 
-        - task_key: refresh_pipeline
-          depends_on:
-            - task_key: notebook_task
-          pipeline_task:
-            pipeline_id: ${resources.pipelines.DATA_MODERNIZATION_pipeline.id}
-
-        - task_key: main_task
-          depends_on:
-            - task_key: refresh_pipeline
           environment_key: default
-          python_wheel_task:
-            package_name: DATA_MODERNIZATION
-            entry_point: main
 
       # A list of task execution environment specifications that can be referenced by tasks of this job.
       environments:
